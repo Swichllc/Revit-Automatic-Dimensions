@@ -1,5 +1,7 @@
 # Revit Automatic Dimensions
  Automatic Dimensions — Swich Design pyRevit Extension
+ 
+Short demo : https://youtu.be/v7vOXhg8PAg
 
 Open-source pyRevit extension that codifies US construction-document
 dimensioning conventions as an auditable, deterministic rule engine — no AI
